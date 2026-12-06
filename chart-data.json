@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 11:00:50 KST",
+  "updatedAt": "2026-12-06 12:00:42 KST",
   "melonDailyDate": "2026-12-06",
   "artists": [
     "G-DRAGON",
@@ -10,11 +10,11 @@
       "id": "melonTop100",
       "name": "멜론 TOP100",
       "type": "realtime",
-      "status": "error",
-      "updatedAt": "2026-12-06 10:00:44 KST",
+      "status": "ok",
+      "updatedAt": "2026-12-06 12:00:42 KST",
       "songs": [
         {
-          "rank": 12,
+          "rank": 13,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
@@ -26,15 +26,15 @@
           }
         },
         {
-          "rank": 37,
+          "rank": 39,
           "title": "BiiiG",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/8cf68f6335e8bbfd0059.jpg",
           "change": {
-            "type": "up",
-            "value": 4,
-            "label": "▲ 4"
+            "type": "down",
+            "value": 1,
+            "label": "▼ 1"
           }
         },
         {
@@ -49,15 +49,14 @@
             "label": "—"
           }
         }
-      ],
-      "error": "HTTPSConnectionPool(host='www.melon.com', port=443): Max retries exceeded with url: /chart/index.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.melon.com', port=443) at 0x7ff2ff88aa20>, 'Connection to www.melon.com timed out. (connect timeout=20)'))"
+      ]
     },
     "melonDaily": {
       "id": "melonDaily",
       "name": "멜론 일간",
       "type": "daily",
-      "status": "error",
-      "updatedAt": "2026-12-06 10:00:44 KST",
+      "status": "ok",
+      "updatedAt": "2026-12-06 12:00:42 KST",
       "songs": [
         {
           "rank": 12,
@@ -95,15 +94,14 @@
             "label": "—"
           }
         }
-      ],
-      "error": "HTTPSConnectionPool(host='www.melon.com', port=443): Max retries exceeded with url: /chart/day/index.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.melon.com', port=443) at 0x7ff2ff88b3e0>, 'Connection to www.melon.com timed out. (connect timeout=20)'))"
+      ]
     },
     "genieTop200": {
       "id": "genieTop200",
       "name": "지니 TOP200",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-06 11:00:50 KST",
+      "updatedAt": "2026-12-06 12:00:42 KST",
       "songs": [
         {
           "rank": 22,
@@ -112,9 +110,9 @@
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "up",
-            "value": 21,
-            "label": "▲ 21"
+            "type": "same",
+            "value": 0,
+            "label": "—"
           }
         }
       ]
@@ -124,7 +122,7 @@
       "name": "벅스 실시간",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-06 11:00:50 KST",
+      "updatedAt": "2026-12-06 12:00:42 KST",
       "songs": [
         {
           "rank": 7,
@@ -133,21 +131,33 @@
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "up",
-            "value": 1,
-            "label": "▲ 1"
+            "type": "same",
+            "value": 0,
+            "label": "—"
           }
         },
         {
-          "rank": 80,
+          "rank": 53,
           "title": "BiiiG",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/8cf68f6335e8bbfd0059.jpg",
           "change": {
-            "type": "down",
-            "value": 10,
-            "label": "▼ 10"
+            "type": "up",
+            "value": 27,
+            "label": "▲ 27"
+          }
+        },
+        {
+          "rank": 94,
+          "title": "HOME SWEET HOME (feat. 태양, 대성)",
+          "artist": "G-DRAGON",
+          "artistGroup": "G-DRAGON",
+          "albumImage": "/assets/albums/affc37c45ed9c1040415.jpg",
+          "change": {
+            "type": "up",
+            "value": 13,
+            "label": "▲ 13"
           }
         }
       ]
