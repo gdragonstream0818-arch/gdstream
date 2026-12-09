@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 10:00:42 KST",
+  "updatedAt": "2026-12-09 10:06:04 KST",
   "melonDailyDate": "2026-12-09",
   "artists": [
     "G-DRAGON",
@@ -11,7 +11,7 @@
       "name": "멜론 TOP100",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-09 10:00:42 KST",
+      "updatedAt": "2026-12-09 10:06:04 KST",
       "songs": [
         {
           "rank": 11,
@@ -56,7 +56,7 @@
       "name": "멜론 일간",
       "type": "daily",
       "status": "ok",
-      "updatedAt": "2026-12-09 10:00:42 KST",
+      "updatedAt": "2026-12-09 10:06:04 KST",
       "songs": [
         {
           "rank": 14,
@@ -101,7 +101,7 @@
       "name": "지니 TOP200",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-09 10:00:42 KST",
+      "updatedAt": "2026-12-09 10:06:04 KST",
       "songs": [
         {
           "rank": 17,
@@ -122,10 +122,10 @@
       "name": "벅스 실시간",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-09 10:00:42 KST",
+      "updatedAt": "2026-12-09 10:06:04 KST",
       "songs": [
         {
-          "rank": 9,
+          "rank": 8,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
@@ -137,15 +137,15 @@
           }
         },
         {
-          "rank": 68,
+          "rank": 74,
           "title": "BiiiG",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/8cf68f6335e8bbfd0059.jpg",
           "change": {
-            "type": "up",
+            "type": "down",
             "value": 6,
-            "label": "▲ 6"
+            "label": "▼ 6"
           }
         }
       ]
