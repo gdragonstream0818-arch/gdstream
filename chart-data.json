@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 04:00:43 KST",
+  "updatedAt": "2026-12-10 05:00:45 KST",
   "melonDailyDate": "2026-12-10",
   "artists": [
     "G-DRAGON",
@@ -50,7 +50,7 @@
           }
         }
       ],
-      "error": "HTTPSConnectionPool(host='www.melon.com', port=443): Max retries exceeded with url: /chart/index.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.melon.com', port=443) at 0x7bb557f9ebd0>, 'Connection to www.melon.com timed out. (connect timeout=20)'))"
+      "error": "HTTPSConnectionPool(host='www.melon.com', port=443): Max retries exceeded with url: /chart/index.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.melon.com', port=443) at 0x7cf44748ae10>, 'Connection to www.melon.com timed out. (connect timeout=20)'))"
     },
     "melonDaily": {
       "id": "melonDaily",
@@ -96,14 +96,14 @@
           }
         }
       ],
-      "error": "HTTPSConnectionPool(host='www.melon.com', port=443): Max retries exceeded with url: /chart/day/index.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.melon.com', port=443) at 0x7bb557f9f590>, 'Connection to www.melon.com timed out. (connect timeout=20)'))"
+      "error": "HTTPSConnectionPool(host='www.melon.com', port=443): Max retries exceeded with url: /chart/day/index.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.melon.com', port=443) at 0x7cf44748b7d0>, 'Connection to www.melon.com timed out. (connect timeout=20)'))"
     },
     "genieTop200": {
       "id": "genieTop200",
       "name": "지니 TOP200",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-10 04:00:43 KST",
+      "updatedAt": "2026-12-10 05:00:45 KST",
       "songs": []
     },
     "bugsRealtime": {
@@ -111,7 +111,7 @@
       "name": "벅스 실시간",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-10 04:00:43 KST",
+      "updatedAt": "2026-12-10 05:00:45 KST",
       "songs": [
         {
           "rank": 16,
