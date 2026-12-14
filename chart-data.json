@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 09:00:54 KST",
+  "updatedAt": "2026-12-14 09:13:58 KST",
   "melonDailyDate": "2026-12-14",
   "artists": [
     "G-DRAGON",
@@ -10,31 +10,31 @@
       "id": "melonTop100",
       "name": "멜론 TOP100",
       "type": "realtime",
-      "status": "error",
-      "updatedAt": "2026-12-14 08:00:41 KST",
+      "status": "ok",
+      "updatedAt": "2026-12-14 09:13:58 KST",
       "songs": [
         {
-          "rank": 13,
+          "rank": 12,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "same",
-            "value": 0,
-            "label": "—"
+            "type": "up",
+            "value": 1,
+            "label": "▲ 1"
           }
         },
         {
-          "rank": 45,
+          "rank": 43,
           "title": "HOME SWEET HOME (feat. 태양, 대성)",
           "artist": "G-DRAGON",
           "artistGroup": "G-DRAGON",
           "albumImage": "/assets/albums/affc37c45ed9c1040415.jpg",
           "change": {
-            "type": "same",
-            "value": 0,
-            "label": "—"
+            "type": "up",
+            "value": 2,
+            "label": "▲ 2"
           }
         },
         {
@@ -49,15 +49,14 @@
             "label": "—"
           }
         }
-      ],
-      "error": "HTTPSConnectionPool(host='www.melon.com', port=443): Max retries exceeded with url: /chart/index.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.melon.com', port=443) at 0x7cf0a1286ff0>, 'Connection to www.melon.com timed out. (connect timeout=20)'))"
+      ]
     },
     "melonDaily": {
       "id": "melonDaily",
       "name": "멜론 일간",
       "type": "daily",
-      "status": "error",
-      "updatedAt": "2026-12-14 08:00:41 KST",
+      "status": "ok",
+      "updatedAt": "2026-12-14 09:13:58 KST",
       "songs": [
         {
           "rank": 17,
@@ -95,15 +94,14 @@
             "label": "—"
           }
         }
-      ],
-      "error": "HTTPSConnectionPool(host='www.melon.com', port=443): Max retries exceeded with url: /chart/day/index.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.melon.com', port=443) at 0x7cf0a12879b0>, 'Connection to www.melon.com timed out. (connect timeout=20)'))"
+      ]
     },
     "genieTop200": {
       "id": "genieTop200",
       "name": "지니 TOP200",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-14 09:00:54 KST",
+      "updatedAt": "2026-12-14 09:13:58 KST",
       "songs": [
         {
           "rank": 18,
@@ -124,7 +122,7 @@
       "name": "벅스 실시간",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-14 09:00:54 KST",
+      "updatedAt": "2026-12-14 09:13:58 KST",
       "songs": [
         {
           "rank": 10,
