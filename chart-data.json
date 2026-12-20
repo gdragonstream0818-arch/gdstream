@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 12:00:49 KST",
+  "updatedAt": "2026-12-20 13:00:42 KST",
   "melonDailyDate": "2026-12-20",
   "artists": [
     "G-DRAGON",
@@ -11,10 +11,10 @@
       "name": "멜론 TOP100",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-20 12:00:49 KST",
+      "updatedAt": "2026-12-20 13:00:42 KST",
       "songs": [
         {
-          "rank": 17,
+          "rank": 18,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
@@ -26,15 +26,15 @@
           }
         },
         {
-          "rank": 44,
+          "rank": 46,
           "title": "HOME SWEET HOME (feat. 태양, 대성)",
           "artist": "G-DRAGON",
           "artistGroup": "G-DRAGON",
           "albumImage": "/assets/albums/affc37c45ed9c1040415.jpg",
           "change": {
-            "type": "same",
-            "value": 0,
-            "label": "—"
+            "type": "down",
+            "value": 2,
+            "label": "▼ 2"
           }
         },
         {
@@ -56,7 +56,7 @@
       "name": "멜론 일간",
       "type": "daily",
       "status": "ok",
-      "updatedAt": "2026-12-20 12:00:49 KST",
+      "updatedAt": "2026-12-20 13:00:42 KST",
       "songs": [
         {
           "rank": 20,
@@ -65,25 +65,25 @@
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "down",
-            "value": 1,
-            "label": "▼ 1"
-          }
-        },
-        {
-          "rank": 45,
-          "title": "HOME SWEET HOME (feat. 태양, 대성)",
-          "artist": "G-DRAGON",
-          "artistGroup": "G-DRAGON",
-          "albumImage": "/assets/albums/affc37c45ed9c1040415.jpg",
-          "change": {
             "type": "same",
             "value": 0,
             "label": "—"
           }
         },
         {
-          "rank": 56,
+          "rank": 47,
+          "title": "HOME SWEET HOME (feat. 태양, 대성)",
+          "artist": "G-DRAGON",
+          "artistGroup": "G-DRAGON",
+          "albumImage": "/assets/albums/affc37c45ed9c1040415.jpg",
+          "change": {
+            "type": "down",
+            "value": 2,
+            "label": "▼ 2"
+          }
+        },
+        {
+          "rank": 57,
           "title": "BiiiG",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
@@ -101,18 +101,18 @@
       "name": "지니 TOP200",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-20 12:00:49 KST",
+      "updatedAt": "2026-12-20 13:00:42 KST",
       "songs": [
         {
-          "rank": 29,
+          "rank": 27,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "same",
-            "value": 0,
-            "label": "—"
+            "type": "up",
+            "value": 2,
+            "label": "▲ 2"
           }
         }
       ]
@@ -122,42 +122,30 @@
       "name": "벅스 실시간",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-20 12:00:49 KST",
+      "updatedAt": "2026-12-20 13:00:42 KST",
       "songs": [
         {
-          "rank": 20,
+          "rank": 21,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
             "type": "down",
-            "value": 3,
-            "label": "▼ 3"
+            "value": 1,
+            "label": "▼ 1"
           }
         },
         {
-          "rank": 81,
+          "rank": 70,
           "title": "BiiiG",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/8cf68f6335e8bbfd0059.jpg",
           "change": {
-            "type": "down",
-            "value": 23,
-            "label": "▼ 23"
-          }
-        },
-        {
-          "rank": 99,
-          "title": "HOME SWEET HOME (feat. 태양, 대성)",
-          "artist": "G-DRAGON",
-          "artistGroup": "G-DRAGON",
-          "albumImage": "/assets/albums/affc37c45ed9c1040415.jpg",
-          "change": {
-            "type": "down",
-            "value": 1,
-            "label": "▼ 1"
+            "type": "up",
+            "value": 11,
+            "label": "▲ 11"
           }
         }
       ]
