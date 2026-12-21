@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 08:01:09 KST",
+  "updatedAt": "2026-12-22 08:18:30 KST",
   "melonDailyDate": "2026-12-22",
   "artists": [
     "G-DRAGON",
@@ -10,19 +10,19 @@
       "id": "melonTop100",
       "name": "멜론 TOP100",
       "type": "realtime",
-      "status": "error",
-      "updatedAt": "2026-12-22 07:00:42 KST",
+      "status": "ok",
+      "updatedAt": "2026-12-22 08:18:30 KST",
       "songs": [
         {
-          "rank": 21,
+          "rank": 16,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "up",
-            "value": 1,
-            "label": "▲ 1"
+            "type": "same",
+            "value": 0,
+            "label": "—"
           }
         },
         {
@@ -38,7 +38,7 @@
           }
         },
         {
-          "rank": 58,
+          "rank": 50,
           "title": "BiiiG",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
@@ -49,15 +49,14 @@
             "label": "—"
           }
         }
-      ],
-      "error": "HTTPSConnectionPool(host='www.melon.com', port=443): Max retries exceeded with url: /chart/index.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.melon.com', port=443) at 0x7f778cc96c90>, 'Connection to www.melon.com timed out. (connect timeout=20)'))"
+      ]
     },
     "melonDaily": {
       "id": "melonDaily",
       "name": "멜론 일간",
       "type": "daily",
-      "status": "error",
-      "updatedAt": "2026-12-22 07:00:42 KST",
+      "status": "ok",
+      "updatedAt": "2026-12-22 08:18:30 KST",
       "songs": [
         {
           "rank": 21,
@@ -95,15 +94,14 @@
             "label": "—"
           }
         }
-      ],
-      "error": "HTTPSConnectionPool(host='www.melon.com', port=443): Max retries exceeded with url: /chart/day/index.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.melon.com', port=443) at 0x7f778cc974a0>, 'Connection to www.melon.com timed out. (connect timeout=20)'))"
+      ]
     },
     "genieTop200": {
       "id": "genieTop200",
       "name": "지니 TOP200",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-22 08:01:09 KST",
+      "updatedAt": "2026-12-22 08:18:30 KST",
       "songs": [
         {
           "rank": 27,
@@ -124,7 +122,7 @@
       "name": "벅스 실시간",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-22 08:01:09 KST",
+      "updatedAt": "2026-12-22 08:18:30 KST",
       "songs": [
         {
           "rank": 13,
