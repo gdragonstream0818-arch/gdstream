@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 00:00:46 KST",
+  "updatedAt": "2026-12-26 01:00:43 KST",
   "melonDailyDate": "2026-12-26",
   "artists": [
     "G-DRAGON",
@@ -11,34 +11,34 @@
       "name": "멜론 TOP100",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-26 00:00:46 KST",
+      "updatedAt": "2026-12-26 01:00:43 KST",
       "songs": [
         {
-          "rank": 20,
+          "rank": 33,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "up",
-            "value": 12,
-            "label": "▲ 12"
+            "type": "same",
+            "value": 0,
+            "label": "—"
           }
         },
         {
-          "rank": 50,
+          "rank": 65,
           "title": "HOME SWEET HOME (feat. 태양, 대성)",
           "artist": "G-DRAGON",
           "artistGroup": "G-DRAGON",
           "albumImage": "/assets/albums/affc37c45ed9c1040415.jpg",
           "change": {
-            "type": "up",
-            "value": 4,
-            "label": "▲ 4"
+            "type": "same",
+            "value": 0,
+            "label": "—"
           }
         },
         {
-          "rank": 74,
+          "rank": 81,
           "title": "BiiiG",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
@@ -56,7 +56,7 @@
       "name": "멜론 일간",
       "type": "daily",
       "status": "ok",
-      "updatedAt": "2026-12-26 00:00:46 KST",
+      "updatedAt": "2026-12-26 01:00:43 KST",
       "songs": [
         {
           "rank": 25,
@@ -101,7 +101,7 @@
       "name": "지니 TOP200",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-26 00:00:46 KST",
+      "updatedAt": "2026-12-26 01:00:43 KST",
       "songs": []
     },
     "bugsRealtime": {
@@ -109,30 +109,30 @@
       "name": "벅스 실시간",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-26 00:00:46 KST",
+      "updatedAt": "2026-12-26 01:00:43 KST",
       "songs": [
         {
-          "rank": 25,
+          "rank": 26,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "up",
-            "value": 13,
-            "label": "▲ 13"
+            "type": "down",
+            "value": 1,
+            "label": "▼ 1"
           }
         },
         {
-          "rank": 91,
+          "rank": 64,
           "title": "BiiiG",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/8cf68f6335e8bbfd0059.jpg",
           "change": {
-            "type": "down",
-            "value": 39,
-            "label": "▼ 39"
+            "type": "up",
+            "value": 27,
+            "label": "▲ 27"
           }
         }
       ]
