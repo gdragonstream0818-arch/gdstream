@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 18:00:46 KST",
+  "updatedAt": "2026-12-26 19:00:45 KST",
   "melonDailyDate": "2026-12-26",
   "artists": [
     "G-DRAGON",
@@ -10,31 +10,31 @@
       "id": "melonTop100",
       "name": "멜론 TOP100",
       "type": "realtime",
-      "status": "error",
-      "updatedAt": "2026-12-26 17:00:43 KST",
+      "status": "ok",
+      "updatedAt": "2026-12-26 19:00:45 KST",
       "songs": [
         {
-          "rank": 26,
+          "rank": 19,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "down",
-            "value": 2,
-            "label": "▼ 2"
+            "type": "up",
+            "value": 4,
+            "label": "▲ 4"
           }
         },
         {
-          "rank": 50,
+          "rank": 46,
           "title": "HOME SWEET HOME (feat. 태양, 대성)",
           "artist": "G-DRAGON",
           "artistGroup": "G-DRAGON",
           "albumImage": "/assets/albums/affc37c45ed9c1040415.jpg",
           "change": {
-            "type": "down",
+            "type": "up",
             "value": 1,
-            "label": "▼ 1"
+            "label": "▲ 1"
           }
         },
         {
@@ -45,19 +45,18 @@
           "albumImage": "/assets/albums/8cf68f6335e8bbfd0059.jpg",
           "change": {
             "type": "up",
-            "value": 6,
-            "label": "▲ 6"
+            "value": 2,
+            "label": "▲ 2"
           }
         }
-      ],
-      "error": "HTTPSConnectionPool(host='www.melon.com', port=443): Max retries exceeded with url: /chart/index.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.melon.com', port=443) at 0x7f713928f170>, 'Connection to www.melon.com timed out. (connect timeout=20)'))"
+      ]
     },
     "melonDaily": {
       "id": "melonDaily",
       "name": "멜론 일간",
       "type": "daily",
-      "status": "error",
-      "updatedAt": "2026-12-26 17:00:43 KST",
+      "status": "ok",
+      "updatedAt": "2026-12-26 19:00:45 KST",
       "songs": [
         {
           "rank": 32,
@@ -95,15 +94,14 @@
             "label": "▼ 12"
           }
         }
-      ],
-      "error": "HTTPSConnectionPool(host='www.melon.com', port=443): Max retries exceeded with url: /chart/day/index.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.melon.com', port=443) at 0x7f713928f980>, 'Connection to www.melon.com timed out. (connect timeout=20)'))"
+      ]
     },
     "genieTop200": {
       "id": "genieTop200",
       "name": "지니 TOP200",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-26 18:00:46 KST",
+      "updatedAt": "2026-12-26 19:00:45 KST",
       "songs": [
         {
           "rank": 45,
@@ -112,9 +110,9 @@
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "down",
-            "value": 3,
-            "label": "▼ 3"
+            "type": "same",
+            "value": 0,
+            "label": "—"
           }
         }
       ]
@@ -124,7 +122,7 @@
       "name": "벅스 실시간",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-26 18:00:46 KST",
+      "updatedAt": "2026-12-26 19:00:45 KST",
       "songs": [
         {
           "rank": 17,
