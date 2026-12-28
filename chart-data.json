@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 17:54:29 KST",
+  "updatedAt": "2026-12-28 18:00:45 KST",
   "melonDailyDate": "2026-12-28",
   "artists": [
     "G-DRAGON",
@@ -10,19 +10,19 @@
       "id": "melonTop100",
       "name": "멜론 TOP100",
       "type": "realtime",
-      "status": "error",
-      "updatedAt": "2026-12-28 16:00:45 KST",
+      "status": "ok",
+      "updatedAt": "2026-12-28 18:00:45 KST",
       "songs": [
         {
-          "rank": 24,
+          "rank": 22,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "down",
-            "value": 1,
-            "label": "▼ 1"
+            "type": "same",
+            "value": 0,
+            "label": "—"
           }
         },
         {
@@ -32,32 +32,31 @@
           "artistGroup": "G-DRAGON",
           "albumImage": "/assets/albums/affc37c45ed9c1040415.jpg",
           "change": {
-            "type": "down",
-            "value": 1,
-            "label": "▼ 1"
+            "type": "same",
+            "value": 0,
+            "label": "—"
           }
         },
         {
-          "rank": 57,
+          "rank": 58,
           "title": "BiiiG",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/8cf68f6335e8bbfd0059.jpg",
           "change": {
-            "type": "down",
-            "value": 2,
-            "label": "▼ 2"
+            "type": "same",
+            "value": 0,
+            "label": "—"
           }
         }
-      ],
-      "error": "HTTPSConnectionPool(host='www.melon.com', port=443): Max retries exceeded with url: /chart/index.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.melon.com', port=443) at 0x7f1112096f90>, 'Connection to www.melon.com timed out. (connect timeout=20)'))"
+      ]
     },
     "melonDaily": {
       "id": "melonDaily",
       "name": "멜론 일간",
       "type": "daily",
-      "status": "error",
-      "updatedAt": "2026-12-28 16:00:45 KST",
+      "status": "ok",
+      "updatedAt": "2026-12-28 18:00:45 KST",
       "songs": [
         {
           "rank": 25,
@@ -95,15 +94,14 @@
             "label": "▼ 1"
           }
         }
-      ],
-      "error": "HTTPSConnectionPool(host='www.melon.com', port=443): Max retries exceeded with url: /chart/day/index.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.melon.com', port=443) at 0x7f11120977a0>, 'Connection to www.melon.com timed out. (connect timeout=20)'))"
+      ]
     },
     "genieTop200": {
       "id": "genieTop200",
       "name": "지니 TOP200",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-28 17:54:29 KST",
+      "updatedAt": "2026-12-28 18:00:45 KST",
       "songs": [
         {
           "rank": 40,
@@ -112,9 +110,9 @@
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "up",
-            "value": 7,
-            "label": "▲ 7"
+            "type": "same",
+            "value": 0,
+            "label": "—"
           }
         }
       ]
@@ -124,30 +122,30 @@
       "name": "벅스 실시간",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-28 17:54:29 KST",
+      "updatedAt": "2026-12-28 18:00:45 KST",
       "songs": [
         {
-          "rank": 19,
+          "rank": 14,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
             "type": "up",
-            "value": 7,
-            "label": "▲ 7"
+            "value": 5,
+            "label": "▲ 5"
           }
         },
         {
-          "rank": 69,
+          "rank": 90,
           "title": "BiiiG",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/8cf68f6335e8bbfd0059.jpg",
           "change": {
             "type": "down",
-            "value": 16,
-            "label": "▼ 16"
+            "value": 21,
+            "label": "▼ 21"
           }
         }
       ]
