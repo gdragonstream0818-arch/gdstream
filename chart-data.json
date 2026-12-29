@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 10:01:02 KST",
+  "updatedAt": "2026-12-29 11:00:44 KST",
   "melonDailyDate": "2026-12-29",
   "artists": [
     "G-DRAGON",
@@ -10,8 +10,8 @@
       "id": "melonTop100",
       "name": "멜론 TOP100",
       "type": "realtime",
-      "status": "error",
-      "updatedAt": "2026-12-29 09:00:50 KST",
+      "status": "ok",
+      "updatedAt": "2026-12-29 11:00:44 KST",
       "songs": [
         {
           "rank": 20,
@@ -20,9 +20,9 @@
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "up",
-            "value": 2,
-            "label": "▲ 2"
+            "type": "same",
+            "value": 0,
+            "label": "—"
           }
         },
         {
@@ -38,26 +38,25 @@
           }
         },
         {
-          "rank": 57,
+          "rank": 53,
           "title": "BiiiG",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/8cf68f6335e8bbfd0059.jpg",
           "change": {
-            "type": "up",
-            "value": 2,
-            "label": "▲ 2"
+            "type": "down",
+            "value": 1,
+            "label": "▼ 1"
           }
         }
-      ],
-      "error": "HTTPSConnectionPool(host='www.melon.com', port=443): Max retries exceeded with url: /chart/index.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.melon.com', port=443) at 0x7ff1ea216cf0>, 'Connection to www.melon.com timed out. (connect timeout=20)'))"
+      ]
     },
     "melonDaily": {
       "id": "melonDaily",
       "name": "멜론 일간",
       "type": "daily",
-      "status": "error",
-      "updatedAt": "2026-12-29 09:00:50 KST",
+      "status": "ok",
+      "updatedAt": "2026-12-29 11:00:44 KST",
       "songs": [
         {
           "rank": 25,
@@ -95,26 +94,25 @@
             "label": "▼ 1"
           }
         }
-      ],
-      "error": "HTTPSConnectionPool(host='www.melon.com', port=443): Max retries exceeded with url: /chart/day/index.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.melon.com', port=443) at 0x7ff1ea217500>, 'Connection to www.melon.com timed out. (connect timeout=20)'))"
+      ]
     },
     "genieTop200": {
       "id": "genieTop200",
       "name": "지니 TOP200",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2026-12-29 10:01:02 KST",
+      "updatedAt": "2026-12-29 11:00:44 KST",
       "songs": [
         {
-          "rank": 41,
+          "rank": 43,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
             "type": "down",
-            "value": 8,
-            "label": "▼ 8"
+            "value": 2,
+            "label": "▼ 2"
           }
         }
       ]
@@ -123,35 +121,34 @@
       "id": "bugsRealtime",
       "name": "벅스 실시간",
       "type": "realtime",
-      "status": "error",
-      "updatedAt": "2026-12-29 09:00:50 KST",
+      "status": "ok",
+      "updatedAt": "2026-12-29 11:00:44 KST",
       "songs": [
         {
-          "rank": 13,
+          "rank": 15,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "same",
-            "value": 0,
-            "label": "—"
+            "type": "down",
+            "value": 2,
+            "label": "▼ 2"
           }
         },
         {
-          "rank": 80,
+          "rank": 87,
           "title": "BiiiG",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/8cf68f6335e8bbfd0059.jpg",
           "change": {
             "type": "down",
-            "value": 8,
-            "label": "▼ 8"
+            "value": 7,
+            "label": "▼ 7"
           }
         }
-      ],
-      "error": "HTTPSConnectionPool(host='music.bugs.co.kr', port=443): Max retries exceeded with url: /chart/track/realtime/total (Caused by ConnectTimeoutError(<HTTPSConnection(host='music.bugs.co.kr', port=443) at 0x7ff1e9b78e90>, 'Connection to music.bugs.co.kr timed out. (connect timeout=20)'))"
+      ]
     }
   }
 }
