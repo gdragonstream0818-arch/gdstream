@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 12:00:42 KST",
+  "updatedAt": "2027-01-01 13:00:38 KST",
   "melonDailyDate": "2027-01-01",
   "artists": [
     "G-DRAGON",
@@ -11,10 +11,10 @@
       "name": "멜론 TOP100",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2027-01-01 12:00:42 KST",
+      "updatedAt": "2027-01-01 13:00:38 KST",
       "songs": [
         {
-          "rank": 23,
+          "rank": 24,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
@@ -32,21 +32,21 @@
           "artistGroup": "G-DRAGON",
           "albumImage": "/assets/albums/affc37c45ed9c1040415.jpg",
           "change": {
-            "type": "down",
-            "value": 2,
-            "label": "▼ 2"
+            "type": "same",
+            "value": 0,
+            "label": "—"
           }
         },
         {
-          "rank": 58,
+          "rank": 62,
           "title": "BiiiG",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/8cf68f6335e8bbfd0059.jpg",
           "change": {
-            "type": "up",
+            "type": "down",
             "value": 4,
-            "label": "▲ 4"
+            "label": "▼ 4"
           }
         }
       ]
@@ -56,42 +56,42 @@
       "name": "멜론 일간",
       "type": "daily",
       "status": "ok",
-      "updatedAt": "2027-01-01 12:00:42 KST",
+      "updatedAt": "2027-01-01 13:00:38 KST",
       "songs": [
         {
-          "rank": 25,
+          "rank": 27,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
             "type": "down",
-            "value": 1,
-            "label": "▼ 1"
+            "value": 2,
+            "label": "▼ 2"
           }
         },
         {
-          "rank": 46,
+          "rank": 48,
           "title": "HOME SWEET HOME (feat. 태양, 대성)",
           "artist": "G-DRAGON",
           "artistGroup": "G-DRAGON",
           "albumImage": "/assets/albums/affc37c45ed9c1040415.jpg",
           "change": {
-            "type": "same",
-            "value": 0,
-            "label": "—"
+            "type": "down",
+            "value": 2,
+            "label": "▼ 2"
           }
         },
         {
-          "rank": 65,
+          "rank": 70,
           "title": "BiiiG",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/8cf68f6335e8bbfd0059.jpg",
           "change": {
             "type": "down",
-            "value": 3,
-            "label": "▼ 3"
+            "value": 5,
+            "label": "▼ 5"
           }
         }
       ]
@@ -101,38 +101,51 @@
       "name": "지니 TOP200",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2027-01-01 12:00:42 KST",
-      "songs": []
+      "updatedAt": "2027-01-01 13:00:38 KST",
+      "songs": [
+        {
+          "rank": 49,
+          "title": "기립 (GiiiRIP)",
+          "artist": "BIGBANG (빅뱅)",
+          "artistGroup": "BIGBANG",
+          "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
+          "change": {
+            "type": "up",
+            "value": 9,
+            "label": "▲ 9"
+          }
+        }
+      ]
     },
     "bugsRealtime": {
       "id": "bugsRealtime",
       "name": "벅스 실시간",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2027-01-01 12:00:42 KST",
+      "updatedAt": "2027-01-01 13:00:38 KST",
       "songs": [
         {
-          "rank": 26,
+          "rank": 21,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "down",
-            "value": 4,
-            "label": "▼ 4"
+            "type": "up",
+            "value": 5,
+            "label": "▲ 5"
           }
         },
         {
-          "rank": 92,
+          "rank": 85,
           "title": "BiiiG",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/8cf68f6335e8bbfd0059.jpg",
           "change": {
-            "type": "down",
-            "value": 21,
-            "label": "▼ 21"
+            "type": "up",
+            "value": 7,
+            "label": "▲ 7"
           }
         }
       ]
