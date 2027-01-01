@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 15:00:39 KST",
+  "updatedAt": "2027-01-01 16:00:44 KST",
   "melonDailyDate": "2027-01-01",
   "artists": [
     "G-DRAGON",
@@ -10,7 +10,7 @@
       "id": "melonTop100",
       "name": "멜론 TOP100",
       "type": "realtime",
-      "status": "ok",
+      "status": "error",
       "updatedAt": "2027-01-01 15:00:39 KST",
       "songs": [
         {
@@ -49,13 +49,14 @@
             "label": "▼ 3"
           }
         }
-      ]
+      ],
+      "error": "HTTPSConnectionPool(host='www.melon.com', port=443): Max retries exceeded with url: /chart/index.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.melon.com', port=443) at 0x7f1a4d60ade0>, 'Connection to www.melon.com timed out. (connect timeout=20)'))"
     },
     "melonDaily": {
       "id": "melonDaily",
       "name": "멜론 일간",
       "type": "daily",
-      "status": "ok",
+      "status": "error",
       "updatedAt": "2027-01-01 15:00:39 KST",
       "songs": [
         {
@@ -94,14 +95,15 @@
             "label": "▼ 5"
           }
         }
-      ]
+      ],
+      "error": "HTTPSConnectionPool(host='www.melon.com', port=443): Max retries exceeded with url: /chart/day/index.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.melon.com', port=443) at 0x7f1a4d60b5f0>, 'Connection to www.melon.com timed out. (connect timeout=20)'))"
     },
     "genieTop200": {
       "id": "genieTop200",
       "name": "지니 TOP200",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2027-01-01 15:00:39 KST",
+      "updatedAt": "2027-01-01 16:00:44 KST",
       "songs": [
         {
           "rank": 46,
@@ -110,9 +112,9 @@
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "down",
-            "value": 3,
-            "label": "▼ 3"
+            "type": "same",
+            "value": 0,
+            "label": "—"
           }
         }
       ]
@@ -122,30 +124,30 @@
       "name": "벅스 실시간",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2027-01-01 15:00:39 KST",
+      "updatedAt": "2027-01-01 16:00:44 KST",
       "songs": [
         {
-          "rank": 22,
+          "rank": 26,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "up",
+            "type": "down",
             "value": 4,
-            "label": "▲ 4"
+            "label": "▼ 4"
           }
         },
         {
-          "rank": 83,
+          "rank": 87,
           "title": "BiiiG",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/8cf68f6335e8bbfd0059.jpg",
           "change": {
-            "type": "up",
-            "value": 2,
-            "label": "▲ 2"
+            "type": "down",
+            "value": 4,
+            "label": "▼ 4"
           }
         }
       ]
