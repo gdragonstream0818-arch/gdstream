@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 16:16:45 KST",
+  "updatedAt": "2027-01-02 17:00:38 KST",
   "melonDailyDate": "2027-01-02",
   "artists": [
     "G-DRAGON",
@@ -11,7 +11,7 @@
       "name": "멜론 TOP100",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2027-01-02 16:16:45 KST",
+      "updatedAt": "2027-01-02 17:00:38 KST",
       "songs": [
         {
           "rank": 24,
@@ -32,21 +32,21 @@
           "artistGroup": "G-DRAGON",
           "albumImage": "/assets/albums/affc37c45ed9c1040415.jpg",
           "change": {
-            "type": "down",
-            "value": 1,
-            "label": "▼ 1"
+            "type": "same",
+            "value": 0,
+            "label": "—"
           }
         },
         {
-          "rank": 62,
+          "rank": 60,
           "title": "BiiiG",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/8cf68f6335e8bbfd0059.jpg",
           "change": {
-            "type": "down",
-            "value": 1,
-            "label": "▼ 1"
+            "type": "up",
+            "value": 2,
+            "label": "▲ 2"
           }
         }
       ]
@@ -56,7 +56,7 @@
       "name": "멜론 일간",
       "type": "daily",
       "status": "ok",
-      "updatedAt": "2027-01-02 16:16:45 KST",
+      "updatedAt": "2027-01-02 17:00:38 KST",
       "songs": [
         {
           "rank": 26,
@@ -101,18 +101,18 @@
       "name": "지니 TOP200",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2027-01-02 16:16:45 KST",
+      "updatedAt": "2027-01-02 17:00:38 KST",
       "songs": [
         {
-          "rank": 50,
+          "rank": 48,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "down",
-            "value": 5,
-            "label": "▼ 5"
+            "type": "up",
+            "value": 2,
+            "label": "▲ 2"
           }
         }
       ]
@@ -122,30 +122,30 @@
       "name": "벅스 실시간",
       "type": "realtime",
       "status": "ok",
-      "updatedAt": "2027-01-02 16:16:45 KST",
+      "updatedAt": "2027-01-02 17:00:38 KST",
       "songs": [
         {
-          "rank": 27,
+          "rank": 25,
           "title": "기립 (GiiiRIP)",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/40552b07f4c5cf563481.jpg",
           "change": {
-            "type": "down",
-            "value": 4,
-            "label": "▼ 4"
+            "type": "up",
+            "value": 2,
+            "label": "▲ 2"
           }
         },
         {
-          "rank": 57,
+          "rank": 71,
           "title": "BiiiG",
           "artist": "BIGBANG (빅뱅)",
           "artistGroup": "BIGBANG",
           "albumImage": "/assets/albums/8cf68f6335e8bbfd0059.jpg",
           "change": {
-            "type": "up",
-            "value": 30,
-            "label": "▲ 30"
+            "type": "down",
+            "value": 14,
+            "label": "▼ 14"
           }
         }
       ]
